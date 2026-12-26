@@ -59,8 +59,6 @@ The red haze in the "MIP axis 0" column is false density. That direction is not 
 | 3DGR-GCP | Paper | 56.24 | 30.56 | 70.03 | 98.69 |
 | 3DGR-GCP | This project | 88.53 | 20.92 | 61.61 | 96.27 |
 
-Compare the trend between initializations rather than the absolute values. The projector, preprocessing, test cases and possibly the metric definitions differ from the paper's.
-
 ## Differences from the paper
 
 | | Paper | This project |
